@@ -1,0 +1,55 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Local data, generated artifacts, and vector stores
+documents/
+data/raw/
+data/processed/
+vectorstore/
+chroma_db/
+faiss_index/
+*.pkl
+*.pickle
+*.sqlite
+*.sqlite3
+*.db
+logs/
+outputs/
+
+# Model weights and generated model artifacts
+models/
+model_weights/
+*.bin
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local ad hoc connection checks
+check_env.py
+test_connection.py
+test_groq.py
